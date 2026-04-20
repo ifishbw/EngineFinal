@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://u8fj4ptcukf1"]
+
+[ext_resource type="Script" uid="uid://dykowmc451nn5" path="res://game_mode.gd" id="1_sun6j"]
+[ext_resource type="Script" uid="uid://cn7wr2hxdram2" path="res://Character/Core/Loadout/load_out_data.gd" id="2_0i4cq"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="3_bppjw"]
+[ext_resource type="Resource" uid="uid://brv6i1s2j6gl1" path="res://Character/Attachments/MovementMomentum/movement_momentum.tres" id="4_htjo0"]
+[ext_resource type="Resource" uid="uid://b2g3svr3854rj" path="res://Character/Attachments/snappy_movement.tres" id="5_pcmjr"]
+[ext_resource type="Resource" uid="uid://j8gupiol4n60" path="res://Character/Attachments/BaseJump/base_jump.tres" id="6_647fo"]
+[ext_resource type="Resource" uid="uid://dev4i2bc1ll87" path="res://Character/Attachments/Gravity/gravity.tres" id="7_en5sj"]
+[ext_resource type="Resource" uid="uid://1nb5mdeopmj7" path="res://Character/Attachments/jump_big.tres" id="8_htjo0"]
+[ext_resource type="Resource" uid="uid://d4dgntfhcvdyi" path="res://Character/Attachments/VVV/vvv.tres" id="9_pcmjr"]
+[ext_resource type="Resource" uid="uid://crgogtl4y02ja" path="res://Character/Attachments/GalaxyGravity/galaxy_gravity.tres" id="10_647fo"]
+[ext_resource type="Resource" uid="uid://bmq1ji3la8blb" path="res://Character/Attachments/Syke/syke.tres" id="11_en5sj"]
+[ext_resource type="Resource" uid="uid://dv22ovhqdnlqm" path="res://Character/Attachments/Porter/porter.tres" id="12_3keql"]
+
+[node name="GameMode" type="Node" unique_id=620810847 node_paths=PackedStringArray("loadOut")]
+script = ExtResource("1_sun6j")
+loadOut = NodePath("LoadOutData")
+
+[node name="LoadOutData" type="Node" parent="." unique_id=1618775415]
+script = ExtResource("2_0i4cq")
+attachments = Dictionary[ExtResource("3_bppjw"), int]({
+ExtResource("4_htjo0"): 6,
+ExtResource("5_pcmjr"): 8,
+ExtResource("6_647fo"): 4,
+ExtResource("7_en5sj"): 7,
+ExtResource("8_htjo0"): 8,
+ExtResource("9_pcmjr"): 8,
+ExtResource("10_647fo"): 8,
+ExtResource("11_en5sj"): 8,
+ExtResource("12_3keql"): 1
+})
+metadata/_custom_type_script = "uid://cn7wr2hxdram2"

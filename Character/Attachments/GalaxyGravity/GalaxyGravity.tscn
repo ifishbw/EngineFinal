@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://h686oatcwrjh"]
+
+[ext_resource type="Script" uid="uid://c7qxuhch1frpv" path="res://Character/Attachments/GalaxyGravity/galaxy_gravity.gd" id="1_wfkhq"]
+
+[node name="GalaxyGravity" type="Node2D" unique_id=1536300800]
+script = ExtResource("1_wfkhq")
+metadata/_custom_type_script = "uid://b4q5tf6sed82a"

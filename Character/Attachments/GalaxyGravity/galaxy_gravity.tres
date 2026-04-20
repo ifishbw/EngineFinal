@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://crgogtl4y02ja"]
+
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="1_6m468"]
+[ext_resource type="Texture2D" uid="uid://buca6wqcf5hmr" path="res://Character/Attachments/BaseJump/BaseJumpIcon.png" id="1_xjwci"]
+[ext_resource type="PackedScene" uid="uid://h686oatcwrjh" path="res://Character/Attachments/GalaxyGravity/GalaxyGravity.tscn" id="2_0oh26"]
+
+[resource]
+script = ExtResource("1_6m468")
+paname = "Galaxt Gravity"
+padescription = "Enable and disable planetary gravity"
+patree = ExtResource("2_0oh26")
+paicon = ExtResource("1_xjwci")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

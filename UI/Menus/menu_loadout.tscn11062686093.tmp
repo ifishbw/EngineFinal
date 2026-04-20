@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://b171lfnyq8xj5"]
+
+[ext_resource type="Script" uid="uid://bqm5sqsd481w1" path="res://UI/Menus/menu_loadout.gd" id="1_lt5pn"]
+[ext_resource type="Script" uid="uid://cgm3nqohi8b77" path="res://UI/Menus/return_button.gd" id="2_cb1nq"]
+[ext_resource type="Script" uid="uid://8uqdpbx661qr" path="res://UI/Menus/button_2.gd" id="3_1nqgd"]
+[ext_resource type="Script" uid="uid://cn7wr2hxdram2" path="res://Character/Core/Loadout/load_out_data.gd" id="3_cb1nq"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="4_67n6d"]
+[ext_resource type="Resource" uid="uid://brv6i1s2j6gl1" path="res://Character/Attachments/AttachementInfo/movement_momentum.tres" id="6_byp7w"]
+[ext_resource type="Resource" uid="uid://b2g3svr3854rj" path="res://Character/Attachments/AttachementInfo/snappy_movement.tres" id="7_ofavd"]
+
+[node name="MenuLoadout" type="Control" unique_id=496137104]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+script = ExtResource("1_lt5pn")
+
+[node name="Panel" type="Panel" parent="." unique_id=1090148125]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="returnButton" type="Button" parent="." unique_id=917657240]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 55.0
+offset_top = 548.0
+offset_right = -960.0
+offset_bottom = -53.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "return
+"
+script = ExtResource("2_cb1nq")
+
+[node name="Button2" type="Button" parent="." unique_id=2030232456]
+layout_mode = 0
+offset_left = 569.0
+offset_top = 322.0
+offset_right = 697.0
+offset_bottom = 371.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+
+[node name="LoadOutData" type="Node" parent="." unique_id=556542066]
+script = ExtResource("3_cb1nq")
+attachments = Dictionary[ExtResource("4_67n6d"), int]({
+ExtResource("6_byp7w"): 6,
+ExtResource("7_ofavd"): 6
+})
+metadata/_custom_type_script = "uid://cn7wr2hxdram2"
+
+[connection signal="pressed" from="returnButton" to="returnButton" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

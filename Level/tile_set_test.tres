@@ -1,0 +1,15 @@
+[gd_resource type="TileSet" format=3 uid="uid://xfh4145te83j"]
+
+[ext_resource type="Texture2D" uid="uid://cfdftod1p42wm" path="res://Level/Test_Tiles.png" id="1_5laof"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q6xyk"]
+texture = ExtResource("1_5laof")
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+6:1/0 = 0
+5:2/0 = 0
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_q6xyk")

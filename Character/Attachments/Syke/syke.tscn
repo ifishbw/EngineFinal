@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://x8krg381tpyw"]
+
+[ext_resource type="Script" uid="uid://gxwg5vupheli" path="res://Character/Attachments/Syke/syke.gd" id="1_cb407"]
+
+[node name="Syke" type="Node2D" unique_id=56575277]
+script = ExtResource("1_cb407")
+probe_distance = 30000.0
+metadata/_custom_type_script = "uid://dfpg6wprgqjlv"
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=2009577803]

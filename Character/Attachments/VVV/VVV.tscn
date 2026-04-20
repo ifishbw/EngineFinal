@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://0dlqdvgcvewm"]
+
+[ext_resource type="Script" uid="uid://bbc7akj5jixjf" path="res://Character/Attachments/VVV/vvv.gd" id="1_fvxy7"]
+
+[node name="Vvv" type="Node2D" unique_id=957901503]
+script = ExtResource("1_fvxy7")
+metadata/_custom_type_script = "uid://b4q5tf6sed82a"

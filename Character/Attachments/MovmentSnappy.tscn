@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b03occtj3ky5f"]
+
+[ext_resource type="Script" uid="uid://skln3oi8u11a" path="res://Character/Core/player_attachment_axis.gd" id="1_oov2l"]
+[ext_resource type="Script" uid="uid://c33jy650j3jf8" path="res://Character/Attachments/attachmentComponents/movement_core.gd" id="2_a3143"]
+
+
+[node name="MovmentSnappy" type="Node2D" unique_id=883523622]
+script = ExtResource("1_oov2l")
+
+[node name="MovementCore" type="Node2D" parent="." unique_id=140321309]
+script = ExtResource("2_a3143")
+accel = Dictionary[String, float]({
+"BaseAir": 10000000.0,
+"BaseGround": 10000000.0
+})
+decel = Dictionary[String, float]({
+"BaseAir": 10000000.0,
+"BaseGround": 10000000.0
+})
+turn = Dictionary[String, float]({
+"BaseAir": 1.0,
+"BaseGround": 1.0
+})
+move_states = Array[String](["BaseGround", "BaseAir"])

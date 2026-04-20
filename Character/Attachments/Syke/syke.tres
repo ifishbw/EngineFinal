@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://bmq1ji3la8blb"]
+
+[ext_resource type="Texture2D" uid="uid://cdse6ig1wh54j" path="res://Art/TestAssets/BoostIcon.png" id="1_03um7"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="1_uy0e8"]
+[ext_resource type="PackedScene" uid="uid://x8krg381tpyw" path="res://Character/Attachments/Syke/syke.tscn" id="2_gixyp"]
+
+[resource]
+script = ExtResource("1_uy0e8")
+paname = "Syke"
+padescription = "Warpping gravity in weird ways"
+patree = ExtResource("2_gixyp")
+patype = 2
+paicon = ExtResource("1_03um7")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

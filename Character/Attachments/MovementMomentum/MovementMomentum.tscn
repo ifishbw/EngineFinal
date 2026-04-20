@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b8jw8ext7cu5x"]
+
+[ext_resource type="Script" uid="uid://skln3oi8u11a" path="res://Character/Core/player_attachment_axis.gd" id="1_h7fxe"]
+[ext_resource type="Script" uid="uid://c33jy650j3jf8" path="res://Character/Attachments/attachmentComponents/movement_core.gd" id="2_h7fxe"]
+
+
+[node name="MovementMomentum" type="Node2D" unique_id=664287259]
+script = ExtResource("1_h7fxe")
+
+[node name="MovementCore" type="Node2D" parent="." unique_id=998887206]
+script = ExtResource("2_h7fxe")
+move_states = Array[String](["BaseGround", "BaseAir"])

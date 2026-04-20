@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://dev4i2bc1ll87"]
+
+[ext_resource type="Texture2D" uid="uid://cdse6ig1wh54j" path="res://Art/TestAssets/BoostIcon.png" id="1_jrhhc"]
+[ext_resource type="PackedScene" uid="uid://i55xswgj4dbd" path="res://Character/Attachments/Gravity/Gravity.tscn" id="2_jrhhc"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="3_pstul"]
+
+[resource]
+script = ExtResource("3_pstul")
+paname = "Gravity"
+padescription = "newtons claim to fame"
+patree = ExtResource("2_jrhhc")
+patype = 2
+paicon = ExtResource("1_jrhhc")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://d4dgntfhcvdyi"]
+
+[ext_resource type="Texture2D" uid="uid://buca6wqcf5hmr" path="res://Character/Attachments/BaseJump/BaseJumpIcon.png" id="1_56mu3"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="1_s5gp2"]
+[ext_resource type="PackedScene" uid="uid://0dlqdvgcvewm" path="res://Character/Attachments/VVV/VVV.tscn" id="2_vnmp2"]
+
+[resource]
+script = ExtResource("1_s5gp2")
+paname = "VVV"
+padescription = "Switch gravity with the press of a button"
+patree = ExtResource("2_vnmp2")
+paicon = ExtResource("1_56mu3")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

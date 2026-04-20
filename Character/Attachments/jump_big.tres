@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://1nb5mdeopmj7"]
+
+[ext_resource type="Texture2D" uid="uid://cdse6ig1wh54j" path="res://Art/TestAssets/BoostIcon.png" id="1_qwplg"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="1_r85fv"]
+[ext_resource type="PackedScene" uid="uid://cq2qfrkq0cb8j" path="res://Character/Attachments/JumpBIG.tscn" id="2_bt5ys"]
+
+[resource]
+script = ExtResource("1_r85fv")
+paname = "BIG jump"
+padescription = "its a really big jump"
+patree = ExtResource("2_bt5ys")
+paicon = ExtResource("1_qwplg")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

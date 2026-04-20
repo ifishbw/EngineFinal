@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://b171lfnyq8xj5"]
+
+[ext_resource type="Script" uid="uid://bqm5sqsd481w1" path="res://UI/Menus/menu_loadout.gd" id="1_lt5pn"]
+[ext_resource type="Script" uid="uid://cgm3nqohi8b77" path="res://UI/Menus/return_button.gd" id="2_cb1nq"]
+[ext_resource type="Script" uid="uid://8uqdpbx661qr" path="res://UI/Menus/attachment_switcher.gd" id="3_1nqgd"]
+
+[node name="MenuLoadout" type="Control" unique_id=496137104]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+script = ExtResource("1_lt5pn")
+
+[node name="Panel" type="Panel" parent="." unique_id=1090148125]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Equip" type="Button" parent="." unique_id=1861901877]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 541.0
+offset_right = 380.0
+offset_bottom = 589.0
+text = "Equip"
+
+[node name="returnButton" type="Button" parent="." unique_id=917657240]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 55.0
+offset_top = 548.0
+offset_right = -960.0
+offset_bottom = -53.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "return
+"
+script = ExtResource("2_cb1nq")
+
+[node name="Axis" type="Button" parent="." unique_id=2030232456 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 215.0
+offset_top = 195.0
+offset_right = 343.0
+offset_bottom = 244.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+slot = 6
+
+[node name="AltLeft" type="Button" parent="." unique_id=1809571692 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 298.0
+offset_right = 217.0
+offset_bottom = 347.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+slot = 5
+
+[node name="AltRight" type="Button" parent="." unique_id=1739838808 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 356.0
+offset_top = 304.0
+offset_right = 484.0
+offset_bottom = 353.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+slot = 4
+
+[node name="FaceBottom" type="Button" parent="." unique_id=292955199 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 739.0
+offset_top = 332.0
+offset_right = 867.0
+offset_bottom = 381.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+
+[node name="FaceTop" type="Button" parent="." unique_id=2086164382 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 743.0
+offset_top = 199.0
+offset_right = 871.0
+offset_bottom = 248.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+slot = 1
+
+[node name="FaceRight" type="Button" parent="." unique_id=996393664 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 881.0
+offset_top = 269.0
+offset_right = 1009.0
+offset_bottom = 318.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+slot = 2
+
+[node name="FaceLeft" type="Button" parent="." unique_id=65169617 node_paths=PackedStringArray("loadOutHolder")]
+layout_mode = 0
+offset_left = 604.0
+offset_top = 266.0
+offset_right = 732.0
+offset_bottom = 315.0
+text = "Slot 1"
+script = ExtResource("3_1nqgd")
+loadOutHolder = NodePath("..")
+slot = 3
+
+[connection signal="pressed" from="Equip" to="." method="_on_equip_pressed"]
+[connection signal="pressed" from="returnButton" to="returnButton" method="_on_pressed"]
+[connection signal="pressed" from="Axis" to="Axis" method="_on_pressed"]
+[connection signal="pressed" from="AltLeft" to="AltLeft" method="_on_pressed"]
+[connection signal="pressed" from="AltRight" to="AltRight" method="_on_pressed"]
+[connection signal="pressed" from="FaceBottom" to="FaceBottom" method="_on_pressed"]
+[connection signal="pressed" from="FaceTop" to="FaceTop" method="_on_pressed"]
+[connection signal="pressed" from="FaceRight" to="FaceRight" method="_on_pressed"]
+[connection signal="pressed" from="FaceLeft" to="FaceLeft" method="_on_pressed"]

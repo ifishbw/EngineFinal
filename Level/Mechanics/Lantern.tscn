@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cd11mttutrav8"]
+
+[ext_resource type="Texture2D" uid="uid://b6wqdkxnx30u0" path="res://icon.svg" id="1_0dq3x"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nsrdh"]
+radius = 12.0
+
+[node name="Lantern" type="Node2D" unique_id=1165476400 groups=["Lantern"]]
+modulate = Color(0.9999998, 0.6250827, 0.22931844, 1)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1333680322]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=883658158]
+shape = SubResource("CircleShape2D_nsrdh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1910408064]
+position = Vector2(0.42187524, 0.20312417)
+scale = Vector2(0.1652832, 0.15942383)
+texture = ExtResource("1_0dq3x")

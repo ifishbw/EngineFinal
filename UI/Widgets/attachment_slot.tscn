@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b6w0rug40d7es"]
+
+[ext_resource type="Script" uid="uid://bb70tb1wb1as7" path="res://UI/Widgets/attachment_slot.gd" id="1_iur2k"]
+
+[node name="AttachmentSlot" type="Button" unique_id=752383248]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_iur2k")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

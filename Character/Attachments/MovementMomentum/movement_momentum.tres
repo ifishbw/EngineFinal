@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://brv6i1s2j6gl1"]
+
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="1_cm1wp"]
+[ext_resource type="Texture2D" uid="uid://cdse6ig1wh54j" path="res://Art/TestAssets/BoostIcon.png" id="1_mmdqj"]
+[ext_resource type="PackedScene" uid="uid://b8jw8ext7cu5x" path="res://Character/Attachments/MovementMomentum/MovementMomentum.tscn" id="2_364cf"]
+
+[resource]
+script = ExtResource("1_cm1wp")
+paname = "Momentum Based Movement"
+padescription = "horiziontal movement with some weight to it"
+patree = ExtResource("2_364cf")
+patype = 1
+paicon = ExtResource("1_mmdqj")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

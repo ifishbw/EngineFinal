@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://b2g3svr3854rj"]
+
+[ext_resource type="Texture2D" uid="uid://cdse6ig1wh54j" path="res://Art/TestAssets/BoostIcon.png" id="1_vo65a"]
+[ext_resource type="PackedScene" uid="uid://b03occtj3ky5f" path="res://Character/Attachments/MovmentSnappy.tscn" id="2_vo65a"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="3_e77so"]
+
+[resource]
+script = ExtResource("3_e77so")
+paname = "Old School movement"
+padescription = "horiziontal movement with none of that momentum shenanigains"
+patree = ExtResource("2_vo65a")
+patype = 1
+paicon = ExtResource("1_vo65a")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

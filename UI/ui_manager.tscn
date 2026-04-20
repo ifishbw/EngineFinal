@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://doyubb286nlf6"]
+
+[ext_resource type="Script" uid="uid://cok2weh1xfxd8" path="res://UI/ui_manager.gd" id="1_rl6cm"]
+
+[node name="UiManager" type="CanvasLayer" unique_id=1413238228]
+script = ExtResource("1_rl6cm")

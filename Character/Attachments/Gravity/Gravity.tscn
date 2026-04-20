@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://i55xswgj4dbd"]
+
+[ext_resource type="Script" uid="uid://dfpg6wprgqjlv" path="res://Character/Core/player_attachment_noinput.gd" id="1_bd2o6"]
+[ext_resource type="Script" uid="uid://c44lnvybk8x32" path="res://Character/Attachments/attachmentComponents/gravity_core.gd" id="2_5bbd2"]
+
+[node name="Gravity" type="Node2D" unique_id=877748372]
+script = ExtResource("1_bd2o6")
+metadata/_custom_type_script = "uid://dfpg6wprgqjlv"
+
+[node name="gravity_core" type="Node2D" parent="." unique_id=746079778]
+script = ExtResource("2_5bbd2")
+grav_states = Array[String](["BaseGround", "BaseAir"])
+gravity = Vector2(0, 400)
+metadata/_custom_type_script = "uid://c44lnvybk8x32"

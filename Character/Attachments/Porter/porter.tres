@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AttachmentInfo" format=3 uid="uid://dv22ovhqdnlqm"]
+
+[ext_resource type="Texture2D" uid="uid://buca6wqcf5hmr" path="res://Character/Attachments/BaseJump/BaseJumpIcon.png" id="1_icon"]
+[ext_resource type="PackedScene" uid="uid://dv22ovrfclyqm" path="res://Character/Attachments/Porter/Porter.tscn" id="2_scene"]
+[ext_resource type="Script" uid="uid://dqri37s4sqjxq" path="res://Character/Core/Loadout/attachment_info.gd" id="3_info"]
+
+[resource]
+script = ExtResource("3_info")
+paname = "Porter"
+padescription = "Input mechanic: porter (implementation TBD)."
+patree = ExtResource("2_scene")
+paicon = ExtResource("1_icon")
+metadata/_custom_type_script = "uid://dqri37s4sqjxq"

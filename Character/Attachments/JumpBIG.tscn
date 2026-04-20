@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cq2qfrkq0cb8j"]
+
+[ext_resource type="Script" uid="uid://cesp6j61lnskp" path="res://Character/Attachments/BaseJump/base_jump.gd" id="1_ouxkm"]
+
+
+[node name="JumpSnappy" type="Node2D" unique_id=649620817]
+script = ExtResource("1_ouxkm")
+jump_states = Array[String](["BaseAir", "BaseGround"])
+jump_mag = 600.0
+
+[node name="BufferTimer" type="Timer" parent="." unique_id=2045090495]
+wait_time = 0.1
+one_shot = true
+
+[node name="CoyoteTimer" type="Timer" parent="." unique_id=1042267354]
+wait_time = 0.15
+one_shot = true

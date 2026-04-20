@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://u424s686ir8i"]
+
+[ext_resource type="Script" uid="uid://bjilx8aln3pv3" path="res://Character/Attachments/noinput_jump_boost.gd" id="1_iewul"]
+
+[node name="JumpBoost" type="Node2D" unique_id=2055748406]
+script = ExtResource("1_iewul")
+extra_jump_magnitude = 500.0

@@ -1,0 +1,2 @@
+extends PlayerAttachment
+class_name PlayerAttachmentAxis

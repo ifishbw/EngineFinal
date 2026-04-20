@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bsaspfrerqk6k"]
+
+[ext_resource type="Script" uid="uid://b7k73tuf8i6tq" path="res://Character/player.gd" id="1_schp4"]
+[ext_resource type="Texture2D" uid="uid://b6wqdkxnx30u0" path="res://icon.svg" id="2_pusnx"]
+[ext_resource type="Script" uid="uid://c0frsjnfi3ebe" path="res://Character/Core/player_attachment_bus.gd" id="3_bus"]
+[ext_resource type="PackedScene" uid="uid://h70mfsarj0ue" path="res://Character/Debug/velocity_frame_debug.tscn" id="4_ssuvf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lgt04"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_713gb"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1180758018 node_paths=PackedStringArray("bus") groups=["Player"]]
+script = ExtResource("1_schp4")
+bus = NodePath("PlayerAttachmentBus")
+
+[node name="PlayerAttachmentBus" type="Node" parent="." unique_id=556748219]
+script = ExtResource("3_bus")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2067679493]
+shape = SubResource("RectangleShape2D_lgt04")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=401242480]
+sprite_frames = SubResource("SpriteFrames_713gb")
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatedSprite2D" unique_id=1593493744]
+scale = Vector2(0.16081509, 0.1600017)
+texture = ExtResource("2_pusnx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1633421507]
+ignore_rotation = false
+zoom = Vector2(2.3, 2.3)
+
+[node name="VelocityFrameDebug" parent="." unique_id=445191540 instance=ExtResource("4_ssuvf")]
